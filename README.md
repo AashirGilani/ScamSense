@@ -7,12 +7,6 @@ No install and no build step.
 
 1. Download or clone this repository.
 2. Open `index.html` in Chrome, Edge or Firefox.
-3. For a phone view, press F12, turn on the device toolbar and set the size to 360 × 800.
-
-## Put it online (GitHub Pages)
-1. Create a **public** repository on GitHub and upload everything in this folder (`index.html` must be at the top).
-2. Open **Settings → Pages**. Under "Build and deployment" choose **Deploy from a branch**, then **main** and **/ (root)**. Save.
-3. After a minute the page shows your live address.
 
 ## Test login
 There is no server, so there are no passwords. Any valid email or 11-digit number starting with 03 works,
@@ -52,16 +46,3 @@ Errors that need a server are shown by adding one of these to the end of the add
 - Accuracy counts the first try on each message.
 - 3 of 5 correct unlocks the next level.
 - Guest progress is not saved. Signed-up progress is saved in the browser only.
-
-## Who built what
-| Member | Roll number | Work |
-|---|---|---|
-| Ali Aashir | 24F-0535 | [Fill] |
-| Shahan Haider | 24F-0617 | [Fill] |
-| Humd Warris | 24F-0542 | [Fill] |
-
-The code was written with Claude (Anthropic), an AI tool.
-
-## Credits
-Material Design Icons by Google (Apache 2.0). Inter and Noto Nastaliq Urdu fonts (SIL Open Font License).
-All messages, links and player names are made up.
